@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "breakbench"
+version = "0.1.0"
+description = "Zero-API local CLI & Web UI for stress-testing, fuzzing, shrinking, and statically auditing C++ and Python algorithmic code."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "typer>=0.12.0",
+    "rich>=13.7.0",
+    "prompt_toolkit>=3.0.40",
+    "fastapi>=0.110.0",
+    "uvicorn>=0.29.0",
+    "psutil>=5.9.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+breakbench = "cli.main:app"
+
+[tool.setuptools]
+packages = ["core", "cli", "api"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

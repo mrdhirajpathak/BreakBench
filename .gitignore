@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# C++ / Java build artifacts
+*.class
+*.exe
+*.out
+*.o
+
+# Frontend (React / Vite)
+web/node_modules/
+web/dist/
+web/.vite/
+.eslintcache
+npm-debug.log*
+*.local
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs, temp, exports & local DBs
+*.log
+tmp/
+temp/
+.tmp/
+*.db
+*.sqlite3
+*.bak
+*.swp
+
+# IDE, AI tools & OS junk
+.vscode/
+.idea/
+.cursor/
+.claude/
+.DS_Store
+Thumbs.db
+desktop.ini
