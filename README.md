@@ -123,3 +123,112 @@ BreakBench/
 ├── docs/
 │   └── screenshots/         # UI screenshots displayed in this README
 └── pyproject.toml
+
+```
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+Make sure you have the following installed on your system:
+
+- **Git**
+- **Python** 3.10+
+- **Node.js** 18+ & npm
+- **g++** *(optional — required to run C++ code)*
+- **JDK (`javac` / `java`)** *(optional — required to run Java code)*
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/mrdhirajpathak/BreakBench.git
+cd BreakBench
+```
+
+### 2. Set Up & Start the Backend (Terminal 1)
+
+Create a virtual environment, activate it, and install the Python package:
+
+**Windows (PowerShell):**
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -e .
+```
+
+**macOS / Linux:**
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -e .
+```
+
+Start the FastAPI backend server:
+
+```bash
+uvicorn api.server:app --reload
+```
+
+### 3. Set Up & Start the Frontend (Terminal 2)
+
+Open a **second terminal** in the `BreakBench` folder and run:
+
+```bash
+cd web
+npm install
+npm run dev
+```
+
+Open the local URL shown in your terminal (usually `http://localhost:5173`) in your browser to launch **BreakBench**.
+
+### 4. Production Frontend Build *(Optional)*
+
+```bash
+cd web
+npm run build
+```
+
+---
+
+## Running Tests
+
+To verify the core verification engine, API, and CLI, run:
+
+```bash
+pytest
+```
+
+---
+
+## Built-in Examples
+
+BreakBench includes ready-to-test pairs of buggy and reference solutions inside `examples/`:
+
+| Example | Language | Purpose |
+| :--- | :--- | :--- |
+| `01_max_subarray_py` | Python | Maximum subarray edge-case mismatch |
+| `02_second_largest_py` | Python | Duplicate / boundary handling bug |
+| `03_string_compress_py` | Python | String compression corner-case failure |
+| `04_zero_pair_cpp` | C++ | Pair-sum logic bug in C++ |
+
+---
+
+## Contributing
+
+Contributions, bug reports, and feature suggestions are welcome!
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/your-feature`)
+3. Commit your changes (`git commit -m "feat: add your feature"`)
+4. Push to the branch (`git push origin feature/your-feature`)
+5. Open a Pull Request
+
+---
+
+## Author
+
+**Dhiraj Pathak** — [@mrdhirajpathak](https://github.com/mrdhirajpathak)
+
+If BreakBench helps you catch tricky bugs faster, consider giving it a star on GitHub!
